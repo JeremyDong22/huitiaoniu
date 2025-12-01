@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>惠挑牛 - 优质肉牛交易平台</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background: #f5f5f5; }
+        .header { background: linear-gradient(135deg, #e74c3c, #c0392b); color: white; padding: 20px; text-align: center; }
+        .header h1 { font-size: 24px; margin-bottom: 5px; }
+        .header p { font-size: 14px; opacity: 0.9; }
+        .search-bar { padding: 15px; background: white; }
+        .search-bar input { width: 100%; padding: 12px 15px; border: 1px solid #ddd; border-radius: 25px; font-size: 14px; }
+        .categories { display: flex; justify-content: space-around; padding: 20px; background: white; margin-top: 10px; }
+        .category { text-align: center; cursor: pointer; }
+        .category-icon { width: 50px; height: 50px; background: #fff3e0; border-radius: 12px; display: flex; align-items: center; justify-content: center; margin: 0 auto 8px; font-size: 24px; }
+        .category span { font-size: 12px; color: #666; }
+        .section-title { padding: 15px; font-size: 16px; font-weight: bold; color: #333; }
+        .cattle-list { padding: 0 15px; }
+        .cattle-card { background: white; border-radius: 12px; margin-bottom: 15px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+        .cattle-image { width: 100%; height: 180px; background: #eee; display: flex; align-items: center; justify-content: center; color: #999; font-size: 48px; }
+        .cattle-info { padding: 15px; }
+        .cattle-info h3 { font-size: 16px; color: #333; margin-bottom: 8px; }
+        .cattle-info .specs { font-size: 13px; color: #888; margin-bottom: 10px; }
+        .cattle-info .price { color: #e74c3c; font-size: 20px; font-weight: bold; }
+        .cattle-info .price small { font-size: 12px; color: #999; margin-left: 5px; text-decoration: line-through; }
+        .cattle-info .seller { display: flex; align-items: center; margin-top: 10px; padding-top: 10px; border-top: 1px solid #eee; }
+        .seller-avatar { width: 30px; height: 30px; background: #ddd; border-radius: 50%; margin-right: 8px; }
+        .seller-name { font-size: 13px; color: #666; }
+        .bottom-nav { position: fixed; bottom: 0; left: 0; right: 0; background: white; display: flex; justify-content: space-around; padding: 10px 0; border-top: 1px solid #eee; }
+        .nav-item { text-align: center; color: #999; font-size: 12px; }
+        .nav-item.active { color: #e74c3c; }
+        .nav-item .icon { font-size: 20px; margin-bottom: 3px; }
+        .banner { margin: 10px 15px; background: linear-gradient(135deg, #f39c12, #e67e22); border-radius: 12px; padding: 20px; color: white; }
+        .banner h2 { font-size: 18px; margin-bottom: 5px; }
+        .banner p { font-size: 13px; opacity: 0.9; }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>惠挑牛</h1>
+        <p>品质肉牛 · 源头直供 · 放心交易</p>
+    </div>
+    <div class="search-bar">
+        <input type="text" placeholder="搜索黄牛、西门塔尔、夏洛莱...">
+    </div>
+    <div class="categories">
+        <div class="category"><div class="category-icon">🐂</div><span>黄牛</span></div>
+        <div class="category"><div class="category-icon">🐄</div><span>西门塔尔</span></div>
+        <div class="category"><div class="category-icon">🦬</div><span>夏洛莱</span></div>
+        <div class="category"><div class="category-icon">📋</div><span>全部分类</span></div>
+    </div>
+    <div class="banner">
+        <h2>新人专享 首单立减500元</h2>
+        <p>优质肉牛产地直发，品质保证</p>
+    </div>
+    <div class="section-title">热门推荐</div>
+    <div class="cattle-list">
+        <div class="cattle-card">
+            <div class="cattle-image">🐂</div>
+            <div class="cattle-info">
+                <h3>精选西门塔尔牛 400斤左右</h3>
+                <div class="specs">月龄: 8个月 | 产地: 吉林 | 防疫齐全</div>
+                <div class="price">¥6,800 <small>¥7,500</small></div>
+                <div class="seller"><div class="seller-avatar"></div><span class="seller-name">吉林张老板 · 5年老店</span></div>
+            </div>
+        </div>
+        <div class="cattle-card">
+            <div class="cattle-image">🐄</div>
+            <div class="cattle-info">
+                <h3>优质鲁西黄牛 600斤</h3>
+                <div class="specs">月龄: 12个月 | 产地: 山东 | 包运输</div>
+                <div class="price">¥9,500 <small>¥10,200</small></div>
+                <div class="seller"><div class="seller-avatar"></div><span class="seller-name">山东李师傅 · 信誉商家</span></div>
+            </div>
+        </div>
+        <div class="cattle-card">
+            <div class="cattle-image">🦬</div>
+            <div class="cattle-info">
+                <h3>夏洛莱牛犊 350斤</h3>
+                <div class="specs">月龄: 6个月 | 产地: 内蒙古 | 现场挑选</div>
+                <div class="price">¥5,600 <small>¥6,000</small></div>
+                <div class="seller"><div class="seller-avatar"></div><span class="seller-name">内蒙王哥 · 产地直供</span></div>
+            </div>
+        </div>
+    </div>
+    <div style="height: 70px;"></div>
+    <div class="bottom-nav">
+        <div class="nav-item active"><div class="icon">🏠</div>首页</div>
+        <div class="nav-item"><div class="icon">📦</div>分类</div>
+        <div class="nav-item"><div class="icon">💬</div>消息</div>
+        <div class="nav-item"><div class="icon">👤</div>我的</div>
+    </div>
+</body>
+</html>
